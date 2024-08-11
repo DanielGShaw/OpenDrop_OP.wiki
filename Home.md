@@ -10,7 +10,7 @@ Below is a directory of available meetings for quick access:
 ### Team Meetings
 Those meeting notes include action items for the week so if you are unsure about the action items, have a look
 - [01-08-2024 Team Meeting Notes](https://unimelbcloud.sharepoint.com/:w:/r/teams/OpenDropOP/Shared%20Documents/General/Meeting%20Minutes/01-08-2024%20Team%20Meeting%20Notes.docx?d=we26993a038a14780a525558078223286&csf=1&web=1&e=VB6Pce)
-- [08-08-2024 Team Meeting Notes]](https://unimelbcloud.sharepoint.com/:w:/r/teams/OpenDropOP/Shared%20Documents/General/Meeting%20Minutes/08-08-2024%20Team%20Meeting%20Notes.docx?d=wd2f5a5b37fd8440887b5f302a5a07539&csf=1&web=1&e=g2x44l) 
+- [08-08-2024 Team Meeting Notes](https://unimelbcloud.sharepoint.com/:w:/r/teams/OpenDropOP/Shared%20Documents/General/Meeting%20Minutes/08-08-2024%20Team%20Meeting%20Notes.docx?d=wd2f5a5b37fd8440887b5f302a5a07539&csf=1&web=1&e=g2x44l) 
 
 ### Client Meetings
 - [Client Meeting 1](link-to-teams)
