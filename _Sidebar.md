@@ -1,5 +1,5 @@
 1. [Home](https://github.com/SamSike/OpenDrop_OP/wiki)
-2. [Requirements Home Page](https://github.com/SamSike/OpenDrop_OP/requirements)
+2. [Requirements Home Page](https://github.com/SamSike/OpenDrop_OP/wiki/requirements)
 3. [Meetings](https://github.com/SamSike/OpenDrop_OP/wiki/meeting)
 4. [Sprint Docs](https://github.com/SamSike/OpenDrop_OP/wiki/sprintdoc_home)
 
