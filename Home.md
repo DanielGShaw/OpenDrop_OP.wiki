@@ -2,7 +2,7 @@
 
 Welcome to the OpenDrop_OP wiki! For detailed project information, please refer to the [README](https://github.com/SamSike/OpenDrop_OP/blob/master/README.rst). Wiki overall structure:
 1. [Home](https://github.com/SamSike/OpenDrop_OP/wiki)
-2. [Requirements Home Page](https://github.com/SamSike/OpenDrop_OP/requirements)
+2. [Requirements Home Page](https://github.com/SamSike/OpenDrop_OP/wiki/requirements)
 3. [Meetings](https://github.com/SamSike/OpenDrop_OP/wiki/meeting)
 4. [Sprint Docs](https://github.com/SamSike/OpenDrop_OP/wiki/sprintdoc_home)
 
