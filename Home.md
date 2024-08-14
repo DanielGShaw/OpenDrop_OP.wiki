@@ -28,7 +28,7 @@ Those meeting notes include action items for the week so if you are unsure about
 - [08-08-2024 Team Meeting Notes](https://unimelbcloud.sharepoint.com/:w:/r/teams/OpenDropOP/Shared%20Documents/General/Meeting%20Minutes/08-08-2024%20Team%20Meeting%20Notes.docx?d=wd2f5a5b37fd8440887b5f302a5a07539&csf=1&web=1&e=g2x44l) 
 
 ### Client Meetings
-- [Client Meeting 1](link-to-teams)
+- 12-08-2024 Client Meeting: [meeting material](https://unimelbcloud.sharepoint.com/:u:/r/teams/OpenDropOP/Shared%20Documents/General/Meeting/12-08-2024%20Client%20Meeting/existing%20approach.pptx.url?csf=1&web=1&e=xwsrtk)
 
 
 ## 2. Project Development Management
